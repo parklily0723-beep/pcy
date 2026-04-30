@@ -1,0 +1,16 @@
+[project]
+name = "ocr-local"
+version = "0.1.0"
+description = "Handwritten digit recognition - Local desktop version"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "torchvision",
+    "numpy",
+    "pillow",
+    "pygame",
+]
+
+[project.scripts]
+inference = "inference:main"
+train = "train:main"

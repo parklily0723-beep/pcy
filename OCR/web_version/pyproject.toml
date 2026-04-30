@@ -1,0 +1,16 @@
+[project]
+name = "ocr-web"
+version = "0.1.0"
+description = "Handwritten digit recognition - Web version"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "torchvision",
+    "numpy",
+    "pillow",
+    "flask",
+]
+
+[project.scripts]
+app = "app:main"
+train = "train:main"
